@@ -1,0 +1,27 @@
+# Context haritası
+
+Başlangıçta `AGENTS.md`, bu dosya, `CURRENT_STATE.md`, `TASKS.md` ve Git durumunu oku. Sonra yalnız göreve ilgili satırları izle.
+
+| Dosya | İçerik | Ne zaman oku | Ne zaman güncelle |
+| --- | --- | --- | --- |
+| `GAME_DESIGN.md` | Onaylı oyun tasarımı ve açık sorular | Mekanik, seviye, tasarım | Tasarım kararı değişince |
+| `ARCHITECTURE.md` | Teknik yapı, sistemler, bağımlılıklar | Yeni sistem, entegrasyon | Mimari değişince |
+| `CURRENT_STATE.md` | Kısa ve doğrulanmış mevcut durum | Her oturum | Anlamlı durum değişince |
+| `TASKS.md` | Görev index'i ve sahiplik | Her oturum, görev seçimi | Görev açılıp durumu değişince |
+| `CONTRACTS.md` | Sistemler arası anlaşmalar | Arayüz veya entegrasyon | Anlaşma koordine edilince |
+| `DECISIONS.md` | Alınmış kararlar ve gerekçeleri | Karar verme, çelişki | Önemli karar onaylanınca |
+| `ROADMAP.md` | Planlanan aşamalar | Öncelik ve kapsam | Plan değişince |
+| `KNOWN_ISSUES.md` | Açık, doğrulanmış sorunlar | Bug fix, teslim | Sorun bulunup çözülünce |
+| `WORKFLOW.md` | Branch, görev ve handoff akışı | Paralel çalışma, PR | İş akışı değişince |
+| `Tasks/` | Ayrıntılı görev dosyaları | İlgili görev | Görev ilerledikçe |
+| `Handoffs/` | Geliştiriciler arası devir | Entegrasyon veya bağımlılık | Devir gerektiğinde |
+| `Systems/` | Sistem bazlı kısa belgeler | İlgili sistemi değiştirme | Sistem davranışı değişince |
+
+## Göreve göre okuma
+
+- Yeni gameplay mekaniği: `GAME_DESIGN`, `ARCHITECTURE`, `CONTRACTS`, ilgili görev.
+- Bug fix: `CURRENT_STATE`, `KNOWN_ISSUES`, ilgili sistem ve görev.
+- Yeni sistem: `ARCHITECTURE`, `CONTRACTS`, `TASKS`.
+- Entegrasyon: `CONTRACTS`, ilgili `Systems/`, `Handoffs/`.
+- Tasarım değişikliği: `GAME_DESIGN`, `ROADMAP`, `DECISIONS`.
+- Görev tamamlama: ilgili görev, `CURRENT_STATE`, gerekirse `Handoffs/`.
