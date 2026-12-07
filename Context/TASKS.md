@@ -5,4 +5,4 @@ Durumlar: `BACKLOG`, `READY`, `IN_PROGRESS`, `BLOCKED`, `REVIEW`, `DONE`, `CANCE
 | Task ID | Title | Owner | Priority | Status | Dependencies | Task file |
 | --- | --- | --- | --- | --- | --- | --- |
 
-Henüz görev veya sahip ataması yapılmadı. Ayrıntı gerektiğinde `Tasks/TEMPLATE.md` dosyasını `Tasks/TASK-<benzersiz-id>.md` olarak kopyalayın ve bu index'e ekleyin. Paralel çalışmada çakışmayı önlemek için geliştirici/sistem prefix'i kullanılabilir (örnek: `TASK-DEV-A-001`, `TASK-DEV-B-001`); bunlar gerçek atama değildir.
+Henüz görev veya sahip ataması yapılmadı. Ayrıntı gerektiğinde `Tasks/TEMPLATE.md` dosyasını `Tasks/<Task-ID>.md` olarak kopyalayın ve bu index'e ekleyin. ID'yi ekip sayısına bağlamayın: GitHub issue varsa `TASK-<issue-numarası>` kullanın; issue yoksa çakışma olasılığını azaltan `TASK-<YYYYMMDD>-<kısa-konu>-<rastgele-4-karakter>` biçimini kullanıp index'te benzersizliğini kontrol edin. Bir sorumlu sahibi ve gerekirse birden çok katkıda bulunan kişi belirtin. Mekanik değişiklikleri de normal görev olarak izleyin.

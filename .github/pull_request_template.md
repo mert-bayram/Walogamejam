@@ -12,5 +12,6 @@
 ## Entegrasyon
 
 - Contract veya ortak dosya etkisi: TBD
+- Mekanik/MVP/roadmap etkisi: TBD
 - Güncellenen context / handoff: TBD
 - Açık risk veya takip işi: TBD

@@ -1,6 +1,6 @@
 # Oyun tasarımı
 
-Bu şablondaki tüm alanlar `NOT_DECIDED`; tema açıklandıktan sonra yalnız alınmış kararları yazın.
+Tema ve oyun tasarımı henüz belirlenmedi. İlk kararları kaydedin; Game Jam boyunca mekanikler, MVP ve öncelikler yeniden değerlendirilebilir. Planlanan, uygulanan ve doğrulanan durumları ayrı tutun.
 
 | Alan | Değer |
 | --- | --- |
@@ -30,3 +30,12 @@ Bu şablondaki tüm alanlar `NOT_DECIDED`; tema açıklandıktan sonra yalnız a
 | Won't Have | TBD |
 | Scope sınırları | TBD |
 | Açık tasarım soruları | Tema ve konsept kararı bekleniyor. |
+
+## Mekanik kayıtları
+
+İlk kapsam belirlendiğinde her mekanik için kısa bir satır açın. Durum: `PROPOSED`, `PLANNED`, `IN_PROGRESS`, `IMPLEMENTED`, `VERIFIED`, `CHANGED`, `REMOVED`. `IMPLEMENTED` kodun varlığını, `VERIFIED` çalışmasının kontrol edildiğini anlatır.
+
+| Mekanik ID / ad | Oyuncu davranışı ve amaç | Öncelik | Durum | İlgili görev / sistem | Son değişiklik |
+| --- | --- | --- | --- | --- | --- |
+
+Mekanik ekleme, değiştirme veya çıkarma için `WORKFLOW.md` akışını kullanın. `REMOVED` kayıtlarının nedenini kısa tutun; artık geçerli olmayan tasarım metnini güncelleyin. İlk kapsam bir dondurma noktası değildir.

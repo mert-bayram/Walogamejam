@@ -14,6 +14,8 @@ assignees: []
 
 **İlgili contract ve sistemler:** TBD
 
+**Mekanik, MVP ve takvim etkisi (varsa):** TBD
+
 **Kabul ölçütleri ve test:** TBD
 
 `Context/TASKS.md` index'ini ve gerekiyorsa `Context/Tasks/` dosyasını güncelleyin.

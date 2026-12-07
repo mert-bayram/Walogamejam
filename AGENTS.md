@@ -1,6 +1,6 @@
 # AI çalışma protokolü
 
-Bu repository iki geliştirici ve bağımsız AI agent'ları için ortak, sürümlü proje hafızasıdır. Önceki sohbetler veya yerel hafıza ortak bilgi sayılmaz. Oyun motoru, tema, tasarım ve görev sahipleri kararlaştırılmadı.
+Bu repository sayısı önceden sınırlanmamış geliştiriciler ve bağımsız AI agent'ları için ortak, sürümlü proje hafızasıdır. Önceki sohbetler veya yerel hafıza ortak bilgi sayılmaz. Oyun motoru Unity olarak seçildi; sürüm, tema, tasarım ve görev sahipleri henüz kararlaştırılmadı.
 
 ## Oturum başlangıcı
 
@@ -17,13 +17,17 @@ Bu repository iki geliştirici ve bağımsız AI agent'ları için ortak, sürü
 
 ## Sahiplik ve entegrasyon
 
-- Her görevin benzersiz ID'si ve sahibi olmalı. Atanmış işi veya başka geliştiricinin sistemini izinsiz üstlenme; kapsam dışı refactoring ve gereksiz bağımlılık ekleme.
-- Ortak dosya ve birden fazla sistemi etkileyen işleri koordine et. Sahiplik erişim kilidi değildir.
+- Her görevin benzersiz ID'si ve bir sorumlu sahibi olmalı; katkıda bulunanlar ayrıca yazılabilir. Ekip büyüklüğüne veya sabit geliştirici kodlarına dayalı ID kullanma. Atanmış işi veya başka geliştiricinin sistemini izinsiz üstlenme; kapsam dışı refactoring ve gereksiz bağımlılık ekleme.
+- Ortak dosya ve birden fazla sistemi etkileyen işleri ilgili bütün sahiplerle koordine et. Sahiplik erişim kilidi değildir.
 - Public interface, imza, event, veri yapısı, enum, ortak sınıf, bağımlılık ve iletişim değişikliklerini `CONTRACTS.md` üzerinden koordine et. Breaking change için ihtiyacı ve etkilenen sistemleri yaz, öneri olarak kaydet, kullanıcı onayı ve ekip koordinasyonu sonrası uygula; ardından contract ve sistem belgelerini güncelle.
 
 ## Görev bitişi
 
-Değişiklikleri incele; mümkünse build/test çalıştır ve sonucu kaydet. Yalnız etkilenen görev, sistem, durum, karar, hata ve handoff dosyalarını güncelle. Diğer geliştiriciyi etkileyen değişiklik için handoff oluştur. `DONE` yalnız kabul ölçütleri karşılanınca kullanılır.
+Değişiklikleri incele; mümkünse Unity Editor açılışı, Play Mode veya build/test çalıştır ve sonucu kaydet. Yalnız etkilenen görev, sistem, durum, karar, hata ve handoff dosyalarını güncelle. Başka geliştiricileri etkileyen değişiklik için handoff oluştur. `DONE` yalnız kabul ölçütleri karşılanınca kullanılır.
+
+## Kapsam ve mekanik değişiklikleri
+
+İlk oyun kapsamı ve mekanikleri belirlendiğinde uygulamaya başlanabilir; bu kararlar Game Jam boyunca değiştirilebilir. Yeni, değişen veya çıkarılan mekaniği `GAME_DESIGN.md` ve ilgili görevde kaydet; çalışan core loop, takvim, sistemler ve contract'lar üzerindeki etkisini hızlıca değerlendir. Gerekli sahiplerle koordine edip önceliği yeniden belirle. Yalnız planlananı uygulanmış gösterme; değişiklik doğrulanınca mevcut durumu güncelle. Ayrıntılı akış `WORKFLOW.md` içindedir.
 
 ## Git güvenliği
 

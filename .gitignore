@@ -11,3 +11,26 @@ Desktop.ini
 .env
 .env.*
 !.env.example
+
+# Unity: generated caches, local settings and build output
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Keep Unity Assets, Packages, ProjectSettings and every asset's .meta file.

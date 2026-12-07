@@ -23,5 +23,5 @@ Başlangıçta `AGENTS.md`, bu dosya, `CURRENT_STATE.md`, `TASKS.md` ve Git duru
 - Bug fix: `CURRENT_STATE`, `KNOWN_ISSUES`, ilgili sistem ve görev.
 - Yeni sistem: `ARCHITECTURE`, `CONTRACTS`, `TASKS`.
 - Entegrasyon: `CONTRACTS`, ilgili `Systems/`, `Handoffs/`.
-- Tasarım değişikliği: `GAME_DESIGN`, `ROADMAP`, `DECISIONS`.
+- Yeni veya değişen mekanik / tasarım: `GAME_DESIGN`, `ROADMAP`, ilgili görev, gerekiyorsa `CONTRACTS` ve `DECISIONS`.
 - Görev tamamlama: ilgili görev, `CURRENT_STATE`, gerekirse `Handoffs/`.
